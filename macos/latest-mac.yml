@@ -1,11 +1,11 @@
 version: 0.1.17
 files:
   - url: MyCode-0.1.17-arm64.zip
-    sha512: ChaRYAb+MS3WpCBQ0TiKnPZA3Zp0zuWjaQvttySZ+PBVMg4un5NXBevrFLVdSnMD/uQgVaC2gWQv5QRZtHgm3w==
-    size: 239837007
+    sha512: FVYX1UbakJ5XTvqZtUsBfWyY3bgKKCjghyGqS21r/VFmpPjlIdO4trT6L3gkn0fgBVlxdfTcnrKuuUaK5itiVQ==
+    size: 239835797
   - url: MyCode-0.1.17-arm64.dmg
-    sha512: NiMsvJp52+extCfgAPRJsogV7KZ9EJCDwBpgkQ4uECFkamwQVcqa0j6QKT+Il4UeM19lMYlWPE0pEN3iTKMr0A==
-    size: 247396174
+    sha512: KW0GiSMeI3c1hdzKBO2VoP7f69cFQhUuKobCVQwpKYY017rB+LE3hYAPWAG30O47Uhlj+6i7+mekcoNQtWo0WQ==
+    size: 247384328
 path: MyCode-0.1.17-arm64.zip
-sha512: ChaRYAb+MS3WpCBQ0TiKnPZA3Zp0zuWjaQvttySZ+PBVMg4un5NXBevrFLVdSnMD/uQgVaC2gWQv5QRZtHgm3w==
-releaseDate: '2026-12-24T12:16:08.078Z'
+sha512: FVYX1UbakJ5XTvqZtUsBfWyY3bgKKCjghyGqS21r/VFmpPjlIdO4trT6L3gkn0fgBVlxdfTcnrKuuUaK5itiVQ==
+releaseDate: '2026-12-24T14:24:12.418Z'

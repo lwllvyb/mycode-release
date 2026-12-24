@@ -1,12 +1,12 @@
 {
-  "id": "46fbabf7-dbe0-4352-aabc-f5e2d1ab921b",
-  "createdAt": "2026-12-24T12:33:06.543Z",
+  "id": "8978b234-66c9-4554-ae36-ba2f0b2da5b7",
+  "createdAt": "2026-12-24T14:30:43.812Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "x9bNYdUMhRNc02DvYfjOIS6bzUv1b6JGZQeQgKp1INw",
-    "key": "ff41aa6d703d7394444cec07c4331017",
+    "hash": "300tpKnZLyGAPDyszhoMD4fMTYGqn94K66bkGHdqlMY",
+    "key": "cdec3f746a4f5bb574c28fdccb11a5af",
     "contentType": "application/javascript",
-    "url": "./_expo/static/js/ios/index-b05b9d20507da07168ac10c5dfc4bd04.hbc"
+    "url": "./_expo/static/js/ios/index-bd2b27542700a40973612e50c08d365c.hbc"
   },
   "assets": [
     {
