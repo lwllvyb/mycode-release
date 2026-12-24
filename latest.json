@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-24T12:33:10.248Z",
+  "sourceCommit": "705b3313f6",
+  "desktop": {
+    "version": "0.1.17",
+    "tag": "v0.1.17",
+    "dmgUrl": "https://github.com/lwllvyb/mycode-release/releases/download/v0.1.17/MyCode-0.1.17-arm64.dmg",
+    "zipUrl": "https://github.com/lwllvyb/mycode-release/releases/download/v0.1.17/MyCode-0.1.17-arm64.zip"
+  },
+  "ios": {
+    "version": "2.6.3",
+    "ipaUrl": "https://github.com/lwllvyb/mycode-release/releases/download/v0.1.17/MyCode-2.6.3-ios.ipa",
+    "otaManifestUrl": "https://raw.githubusercontent.com/lwllvyb/mycode-release/main/ota/ios/2.6.3/manifest.json"
+  }
+}

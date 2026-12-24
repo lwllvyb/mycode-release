@@ -1,0 +1,1276 @@
+{
+  "id": "46fbabf7-dbe0-4352-aabc-f5e2d1ab921b",
+  "createdAt": "2026-12-24T12:33:06.543Z",
+  "runtimeVersion": "2.6.3",
+  "launchAsset": {
+    "hash": "x9bNYdUMhRNc02DvYfjOIS6bzUv1b6JGZQeQgKp1INw",
+    "key": "ff41aa6d703d7394444cec07c4331017",
+    "contentType": "application/javascript",
+    "url": "./_expo/static/js/ios/index-b05b9d20507da07168ac10c5dfc4bd04.hbc"
+  },
+  "assets": [
+    {
+      "hash": "LN_rjlzN55dvcBL7jM5zryIpAp7iHU8VCf7RFIccbNg",
+      "key": "7d40544b395c5949f4646f5e150fe020",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/7d40544b395c5949f4646f5e150fe020"
+    },
+    {
+      "hash": "K3RDqaWOksoRpXW9wRWYYVpX3eMFzYznDWAmBrMCzZg",
+      "key": "a132ecc4ba5c1517ff83c0fb321bc7fc",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/a132ecc4ba5c1517ff83c0fb321bc7fc"
+    },
+    {
+      "hash": "Pd0Hc-0n4j0leJ8wFzGzrEVa2L5aonoKG4OPicbSciU",
+      "key": "0ea69b5077e7c4696db85dbcba75b0e1",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/0ea69b5077e7c4696db85dbcba75b0e1"
+    },
+    {
+      "hash": "ku2BdqyMtENipfxqNwNiagAGrGt8snLumfWFAmLsBw4",
+      "key": "2d0a9133e39524f138be6d4db9f4851f",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/2d0a9133e39524f138be6d4db9f4851f"
+    },
+    {
+      "hash": "mtuMXvypMuK3MrKT2oE70uMZUiYwVrzp4lF_7A8LanY",
+      "key": "0a328cd9c1afd0afe8e3b1ec5165b1b4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/0a328cd9c1afd0afe8e3b1ec5165b1b4"
+    },
+    {
+      "hash": "yGu0he7mh-BsUA_EI09RpnhLRTDCrhHQx2SBEQvOMQU",
+      "key": "3cd68ccdb8938e3711da2e8831b85493",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/3cd68ccdb8938e3711da2e8831b85493"
+    },
+    {
+      "hash": "0Dpc16Zu8QxRR5FvnVh4stCgpa1G9AWjHNmWfvqlWv0",
+      "key": "61ca7e64b7d605716c57706cef640b9a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/61ca7e64b7d605716c57706cef640b9a"
+    },
+    {
+      "hash": "q1YT0s5w-mfFkm6DE1NmSUUZn8GV-m_nbF_jzsRS4xo",
+      "key": "aff2c65b39a296d4f7e96d0f58169170",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/aff2c65b39a296d4f7e96d0f58169170"
+    },
+    {
+      "hash": "xOVOagp95jaqFTN4-8YupKQWlb_t-Af5Dfexj_1zP2c",
+      "key": "d8e7601e3df962f83c62371ac14964d8",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d8e7601e3df962f83c62371ac14964d8"
+    },
+    {
+      "hash": "IyXFOnPlTEOMu8YN_92LUT1HG6QuL1ZxPvQEuV4Mofw",
+      "key": "0747a1317bbe9c6fc340b889ef8ab3ae",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/0747a1317bbe9c6fc340b889ef8ab3ae"
+    },
+    {
+      "hash": "sbwYEMoj4sOM12lxxDWR1yYWEGEkDYt5KwV1cZbdtSg",
+      "key": "d84e297c3b3e49a614248143d53e40ca",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d84e297c3b3e49a614248143d53e40ca"
+    },
+    {
+      "hash": "y9-SE-VfZcSNB2rNhCO3ya7k8bgRAf9slaOMTNioZGE",
+      "key": "1190ab078c57159f4245a328118fcd9a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/1190ab078c57159f4245a328118fcd9a"
+    },
+    {
+      "hash": "0FydMNefRaeOVYWi5-xnxqBqiD3ZE34dUFnoyHszznY",
+      "key": "78c625386b4d0690b421eb0fc78f7b9c",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/78c625386b4d0690b421eb0fc78f7b9c"
+    },
+    {
+      "hash": "3Fa5dr1FY44RJfZol0NSXmiGrgvvLI9GUZlIM2hagx8",
+      "key": "dad2fa9f4394a630f0f9a0d6dabd44bc",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/dad2fa9f4394a630f0f9a0d6dabd44bc"
+    },
+    {
+      "hash": "7xP8DfxS7COBdYX9fhCfvfWTo7JUnEDOcaybDtoSzCw",
+      "key": "f3a81967828232c893d547162e922764",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f3a81967828232c893d547162e922764"
+    },
+    {
+      "hash": "tDSnzxjC1M50fHCULqL-4tRBLZOWftkrNy-BC7kmHqU",
+      "key": "d62ddc38b69aff346c20a28774933d6a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d62ddc38b69aff346c20a28774933d6a"
+    },
+    {
+      "hash": "5TS42xRon3nFwpUGU2zVdAJW1AUa5tvFlJhC672_8kg",
+      "key": "5c6a790c0af6d20a2d803d7c138fdec5",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/5c6a790c0af6d20a2d803d7c138fdec5"
+    },
+    {
+      "hash": "s6iIkNPRkdcnq3CWeRT7kt2_l5xoEflOPIEOS8qyZv4",
+      "key": "042718cd7b83cd32cfd9017e9c05f6fc",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/042718cd7b83cd32cfd9017e9c05f6fc"
+    },
+    {
+      "hash": "RE3UGXMFgm6Hc40W6PAzhbVicjosFM1bVDAa2Ur-Msw",
+      "key": "fe873472ace16d2f0192c770a4b9a95a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/fe873472ace16d2f0192c770a4b9a95a"
+    },
+    {
+      "hash": "Bft9IgcdyEM7mdX8QTrpxPZR3wXeNbeb8NJ61VwRs9s",
+      "key": "d9f87f7093bffcd1138f1dce76e096d7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d9f87f7093bffcd1138f1dce76e096d7"
+    },
+    {
+      "hash": "WVWe-2KWAsGGh2EtDluuxjh1W8J4BvqFjvbETIWaF9A",
+      "key": "f9b704f7d0bf2b37a4d7b8a933655d82",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f9b704f7d0bf2b37a4d7b8a933655d82"
+    },
+    {
+      "hash": "3GVLxvkyvhDdTmw4ggqXTVMJXb9bOQb8GGvDz79rJ4s",
+      "key": "bd8417ca3e28cc62fbe75f0462824f2a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/bd8417ca3e28cc62fbe75f0462824f2a"
+    },
+    {
+      "hash": "cCNyZ5TmHiWGm85UCUYGwdiGhagWBAOXNXhf56pHNZU",
+      "key": "e1dacc7e3e9b66b128c4ca22f301e346",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/e1dacc7e3e9b66b128c4ca22f301e346"
+    },
+    {
+      "hash": "xnsZg4ZejnO9-NUXSiv6bKW1WbBXU0zZTbKYx79X-vs",
+      "key": "dfe2cd86458ab28683009fa3a594f55e",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/dfe2cd86458ab28683009fa3a594f55e"
+    },
+    {
+      "hash": "QKRAFjkcFB16rXp4uETFUwxZV3c2tNreDwy5mZoqMos",
+      "key": "1c3082cca9791f55723d3bd8a1d2504b",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/1c3082cca9791f55723d3bd8a1d2504b"
+    },
+    {
+      "hash": "gaRheGzyk2Si3ZWPBrAfBgA47U7eZKRinx6CWVcOa1w",
+      "key": "6d8767d1cba4d73b32527812cff250b5",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/6d8767d1cba4d73b32527812cff250b5"
+    },
+    {
+      "hash": "UzAyuemx1sfVwseLZ0McdnFM1vLA_o2Mxp-wBSvF0kM",
+      "key": "3237f63a1143e3d279226929ed12635e",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/3237f63a1143e3d279226929ed12635e"
+    },
+    {
+      "hash": "45SYbxeoK_w2ohbC3RfG_KARlBfgzZ2k8-runjZlbQg",
+      "key": "b49d7b53403b3eb1299198db3bcd7fa4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/b49d7b53403b3eb1299198db3bcd7fa4"
+    },
+    {
+      "hash": "FQTFNcXgdY8JcSpoDopB3joKsNQSbsKa07Qj9b2Uhu0",
+      "key": "9f10de2059139426b81e2b9df904b638",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/9f10de2059139426b81e2b9df904b638"
+    },
+    {
+      "hash": "-UgUnPICeJJmU1ORghiKU3qjeKn_7ddwXXN0jgYWGjw",
+      "key": "671b90cbd753b70a3c83a042244ca3e3",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/671b90cbd753b70a3c83a042244ca3e3"
+    },
+    {
+      "hash": "uZqjlTAlawTjqbXNi-Pu5NUMg2WSW9vIuFk_Gr-RmOQ",
+      "key": "c4c64fd57a09c2f460aa768693fbd6c8",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/c4c64fd57a09c2f460aa768693fbd6c8"
+    },
+    {
+      "hash": "67lF18_KMXf3n7WXAaGL4P1J8rWi3uthzw0IHy4598k",
+      "key": "8614b2ec7f3b36a03673ec7c7321e556",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/8614b2ec7f3b36a03673ec7c7321e556"
+    },
+    {
+      "hash": "fOfoK5WYLXzFBnepvg2Zv5jYxWafOmkZZSoYbx3Ulag",
+      "key": "472a76373afcba230043fb8136e757ad",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/472a76373afcba230043fb8136e757ad"
+    },
+    {
+      "hash": "3jPw3BjohAhoDA0ZW1GFoJLyvZP4_r1VtedrNBUhuIg",
+      "key": "c609376bd13ecdb7e6fbbee848c15d8b",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/c609376bd13ecdb7e6fbbee848c15d8b"
+    },
+    {
+      "hash": "v8fqkOqpjf4NzeVLsKEJBHxpbs8kAhgmVaDM2DhtVxI",
+      "key": "716d4d96438293ab22bef6f3cec7b3ad",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/716d4d96438293ab22bef6f3cec7b3ad"
+    },
+    {
+      "hash": "7oNqhBCp8oawpM-DyrAlcsu_ZBGIy6hNGTgTO8AtOKc",
+      "key": "cd47fbd4da730049b9b45b9b8d7e7b57",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/cd47fbd4da730049b9b45b9b8d7e7b57"
+    },
+    {
+      "hash": "KmXKfpkDnZp05ACw72AMGd6lCj6gfK7I-DpFWNWueZ4",
+      "key": "7ef25b45b40b5f1fd8af9938d499f9a8",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/7ef25b45b40b5f1fd8af9938d499f9a8"
+    },
+    {
+      "hash": "vdFg5WYVY6qv-1bBqn7fU5LW5s71SUJ-nVD4LmJf2II",
+      "key": "d37c5a80470f4daf8d09b7d1ad7d3d23",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d37c5a80470f4daf8d09b7d1ad7d3d23"
+    },
+    {
+      "hash": "KKStW6dKlsz548hYVSekAi00cixlnuvCG2Z7eHF4GOQ",
+      "key": "b05df19eac516043ed46caf718ddbdb7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/b05df19eac516043ed46caf718ddbdb7"
+    },
+    {
+      "hash": "Xa6miMGu8GxB6v3mJk6DXzMkOdMCAWRk8vyCuSvnxpw",
+      "key": "f96dfa6d74498e2927f10160516db05e",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f96dfa6d74498e2927f10160516db05e"
+    },
+    {
+      "hash": "uJe4hk2AnX2l4v267xuDJCp2VpIOl3atnybZMcYg6NA",
+      "key": "424531a142ca8175b252b46d1eda6a2d",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/424531a142ca8175b252b46d1eda6a2d"
+    },
+    {
+      "hash": "Q9itCmhGalSFLK6RgsdhzLu4NHs-JbORDvzhwPkQ_BI",
+      "key": "5003909d426c3f4df54a28f149040931",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/5003909d426c3f4df54a28f149040931"
+    },
+    {
+      "hash": "a03pyRyFJih0jbJG6RVOEtxIYrbVqmsAebNPrQMh8a4",
+      "key": "9db8bd70606a2de5fbddaa0a4102401b",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/9db8bd70606a2de5fbddaa0a4102401b"
+    },
+    {
+      "hash": "SzNlpKMgv-8eZqADjVf4psXLNwDZQS2sZXKpZB1uwso",
+      "key": "67c4913bb8fca80e0fa9cd8df1306842",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/67c4913bb8fca80e0fa9cd8df1306842"
+    },
+    {
+      "hash": "eULQUpLnIqgC4o8mZyx4pI4JrbzylER8hMy1VlrZaoM",
+      "key": "c5e0a51c77b8f3759a78449420410722",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/c5e0a51c77b8f3759a78449420410722"
+    },
+    {
+      "hash": "lprHzferDv3lGhiY__EiAWNllDzces9Wbo1pOsdUcfw",
+      "key": "bff4e2e3e9d4ee56494a4300091687d4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/bff4e2e3e9d4ee56494a4300091687d4"
+    },
+    {
+      "hash": "lFpfWFf-23KuWYtus8tVq773LEND9AzvI78TkVoBS5g",
+      "key": "ba9dfdc81d691994e29fb4f6cbd61037",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/ba9dfdc81d691994e29fb4f6cbd61037"
+    },
+    {
+      "hash": "lBsXyGg3Jjuy5sQsAAE6ZaKLsO3vLitFhY8nJNaHXZ0",
+      "key": "5a8112f992d95a698aa9e88f560edbed",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/5a8112f992d95a698aa9e88f560edbed"
+    },
+    {
+      "hash": "UHC6VdK6V8QR8nOyaK1_ZEgcHy3E17JJPjWupc98Fho",
+      "key": "908ed8892110c33ff9c6df1dfbcf542d",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/908ed8892110c33ff9c6df1dfbcf542d"
+    },
+    {
+      "hash": "7bRZhKGM53s1v0eP-c0vKfI_EX_YZ1VmipoPKjQUiqI",
+      "key": "4872262845684f3e08eb1da7cd008f86",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4872262845684f3e08eb1da7cd008f86"
+    },
+    {
+      "hash": "UkdEZXKAwKUN0hx8twO-sf9R8tMqGpIXcRlGtkLr9JU",
+      "key": "1f8b44a1afe4a81ec5c3b51bfa6c40a6",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/1f8b44a1afe4a81ec5c3b51bfa6c40a6"
+    },
+    {
+      "hash": "sZvBGuQfbjNtNEChZmGEAAqvDdxqbjohG1-WaaYrLZc",
+      "key": "bf499963f2e856ff134dc3fdbdb9fda3",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/bf499963f2e856ff134dc3fdbdb9fda3"
+    },
+    {
+      "hash": "rqS57p080bzYEB2m6Uytc9CeZdhPF44e2VWRiGdo-QI",
+      "key": "e9a9cc991afd287fcd97678f7064e3d7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/e9a9cc991afd287fcd97678f7064e3d7"
+    },
+    {
+      "hash": "C4hdKJiKgtofUINEmNkrbi8kU0WI-bFI5dlM1u2tiZk",
+      "key": "0ffd5d991097c3131479337fcb14eeb4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/0ffd5d991097c3131479337fcb14eeb4"
+    },
+    {
+      "hash": "OCB6or01JtZ8K0AYoMj0ipj3309Fz5ODV6cJXT9hCQs",
+      "key": "f260126104577dfbaa1056e14e8a88ec",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f260126104577dfbaa1056e14e8a88ec"
+    },
+    {
+      "hash": "GUNqeMR_5I-KMBI0KMZXECW3vp5XylOUWekSFkZtxRc",
+      "key": "ef83e8c6bce5423eec88754cf72860a9",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/ef83e8c6bce5423eec88754cf72860a9"
+    },
+    {
+      "hash": "JU93eYCtMYEiIZOSe9VGKUnxPGgLRyc-afmah4xq42U",
+      "key": "ab7b9d1e5a8b779fbf9fcce61c4224e1",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/ab7b9d1e5a8b779fbf9fcce61c4224e1"
+    },
+    {
+      "hash": "HQoiMViebpJsLBAtqA6qwlbtE69azlMidowN4QET_EE",
+      "key": "5edf0f64ecc5d8dee96175c6b273af06",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/5edf0f64ecc5d8dee96175c6b273af06"
+    },
+    {
+      "hash": "5YgAd9kv17SC5dpBgktHgZaWp0MRQg98pX-2jgObFn8",
+      "key": "eaa57044aca1c81bea1b2c4ee3f72671",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/eaa57044aca1c81bea1b2c4ee3f72671"
+    },
+    {
+      "hash": "utrnxs6gux-OB2RTQHMlMZCUw6T3IGJ182VZz9bgOMU",
+      "key": "552a147549a053f1e4a1386256ef9829",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/552a147549a053f1e4a1386256ef9829"
+    },
+    {
+      "hash": "mraWpDf7yBLmtuK-mJaYR_ZFwdPMniX_-Yvbpmk5LIA",
+      "key": "38a9d7372e048e9dda0274715201b246",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/38a9d7372e048e9dda0274715201b246"
+    },
+    {
+      "hash": "eloOhqzjW9ex8OkB7dIBGkZgTJudDHNkUxv-UvIKgCw",
+      "key": "1ceeb687629f1d4bd76979f839984dc3",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/1ceeb687629f1d4bd76979f839984dc3"
+    },
+    {
+      "hash": "uOWPJ_aJQHK18FQU-wYTAoWNVnS4qFKngMujt1rlPDs",
+      "key": "534e60c98ee4283652943a26b50cb56c",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/534e60c98ee4283652943a26b50cb56c"
+    },
+    {
+      "hash": "IcQJoeeji5VjTqTHMA7gGsFPEEKZ1bWEUytC0mVPQ38",
+      "key": "b7446dee1b618dd4d43f3aabe8f2566f",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/b7446dee1b618dd4d43f3aabe8f2566f"
+    },
+    {
+      "hash": "lOKc2IkDr7so4qVV3M4WtbDYblyepoTttkY_Xu7_vVM",
+      "key": "0dde964b2b28215df7843b487b08bc82",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/0dde964b2b28215df7843b487b08bc82"
+    },
+    {
+      "hash": "J9G4ADKPxQuXNGhw2TF3Z3FWdJ7Kr7VDrPgrydGKsSU",
+      "key": "787591d76f663af35a18de4a6962b365",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/787591d76f663af35a18de4a6962b365"
+    },
+    {
+      "hash": "2QvIkPPKJm19pLf4_GXFCrq26m2dkYCWBQB-NVRRH2k",
+      "key": "4ea67a0d028235e34d2cdfab608eff14",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4ea67a0d028235e34d2cdfab608eff14"
+    },
+    {
+      "hash": "89Gb71Xdo3jPsCrd6MfhR6kqNYZMqhfa-zcf_2mOFEg",
+      "key": "2df99b82c4b47e5e17bbd816513be8bb",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/2df99b82c4b47e5e17bbd816513be8bb"
+    },
+    {
+      "hash": "bglI-LHvQnuvV8TMfbXHdbq53DTWAJD6H1enBlJ36Ms",
+      "key": "1baf5ddd2ed07e3c6808096291a3ece5",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/1baf5ddd2ed07e3c6808096291a3ece5"
+    },
+    {
+      "hash": "lM2xXO_qHrhkKOAPqz8SqQICNsDP9rVUvITB6eYCpTE",
+      "key": "811522a5b51b7e0deb58072badef9c52",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/811522a5b51b7e0deb58072badef9c52"
+    },
+    {
+      "hash": "AL4gGtLS6ZXw_lNNA2HVmY7hGQEzJVzJL739HF5wvxs",
+      "key": "6cd9d6b97db836ab493850ba9cbb6e3d",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/6cd9d6b97db836ab493850ba9cbb6e3d"
+    },
+    {
+      "hash": "qNFGwTMYEXTn683g__2TVSceweOCFR0niU8leo-b2HE",
+      "key": "4a04267a75ad1d92a15ff435a953fc99",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4a04267a75ad1d92a15ff435a953fc99"
+    },
+    {
+      "hash": "gxhaeFP1xxuoUvLhl7Cc_6gFyi5LN9AfNppNFKAwAfc",
+      "key": "fbc78082a21590b1ab30292029112fbc",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/fbc78082a21590b1ab30292029112fbc"
+    },
+    {
+      "hash": "Dp6oK_ijskk_ZIh26KsKWuZIdZ2Fx-LHxoNC0RwdWO0",
+      "key": "c7167eacf562f4d01e105f031f7f5374",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/c7167eacf562f4d01e105f031f7f5374"
+    },
+    {
+      "hash": "DbjKjZZct4LN5BHg_jgV0bAAxBHaklhybGlxR4moFlI",
+      "key": "717e157ccb4a72e2d70d7a625c17a648",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/717e157ccb4a72e2d70d7a625c17a648"
+    },
+    {
+      "hash": "JyaI9pal7IT60YY_b_VmyCsCU3u2sXeT4AKSd5mO0Pw",
+      "key": "d48bf0b4ea12e6121fac14581d107f2f",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d48bf0b4ea12e6121fac14581d107f2f"
+    },
+    {
+      "hash": "Lw14O2Hgcv3xbIDC8TG_H_oUktc7tkJjlqjJPhJXWq8",
+      "key": "8757c1a8c51eedf53c5a23660bcd3674",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/8757c1a8c51eedf53c5a23660bcd3674"
+    },
+    {
+      "hash": "eAH2s86FNQLH3M2sNBLqcFkAorJkCl9H15OrHthjf7Y",
+      "key": "e857a57f6bc6e9b16018c8df6f2891f3",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/e857a57f6bc6e9b16018c8df6f2891f3"
+    },
+    {
+      "hash": "XJZtd-cnSGtSQbozZHHLe07CPXiMAug9oZUhtPa2thU",
+      "key": "15de47b6bc50218d30010bf0187c1d9e",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/15de47b6bc50218d30010bf0187c1d9e"
+    },
+    {
+      "hash": "7gx71zCVPILLGrmNUpCNqA0-vcvizFUnOLprmjpf-lE",
+      "key": "f05a808f7dd69bb2bea818cb3d5ea5e7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f05a808f7dd69bb2bea818cb3d5ea5e7"
+    },
+    {
+      "hash": "40NzwHjiyH4nmXywCRDlCGL8NrLkt236iPAfckZkwTY",
+      "key": "518284c7d47d3239772dc0c6a134d752",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/518284c7d47d3239772dc0c6a134d752"
+    },
+    {
+      "hash": "GL9cImYyz7XaKHqz-CDWbpxmHBVrEnfduKKb386s-BI",
+      "key": "3cf24152a44c23208cc7874089a09e79",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/3cf24152a44c23208cc7874089a09e79"
+    },
+    {
+      "hash": "868pfi00oEmiFLXPnX3qgmCtSgV0exfq9TK0OIHtW_k",
+      "key": "a25f834c19d216241672d1aa1101a54c",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/a25f834c19d216241672d1aa1101a54c"
+    },
+    {
+      "hash": "Atrmm2Ad1cr0YQgf7d8zzDe8Y4PGIgdFL0hqpIsUYy8",
+      "key": "6a095eb1c33bc031979f93a69216681d",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/6a095eb1c33bc031979f93a69216681d"
+    },
+    {
+      "hash": "1ozMzSOeR1pO8_W6gXipdedl-f0CRXaSlBBM1LWvBec",
+      "key": "19ccb2dbc530faae91eda8a35686515b",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/19ccb2dbc530faae91eda8a35686515b"
+    },
+    {
+      "hash": "Si90uRYZPYaGPUncNtlR7pnY22bEviuO3asPgjKYzc8",
+      "key": "61bddde7180f3c2754eafd8e343a6889",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/61bddde7180f3c2754eafd8e343a6889"
+    },
+    {
+      "hash": "_EZnlI7YMBn2kFRzqTw6hbMkHMQF4UlUrSFRHIeknLA",
+      "key": "f360fbd77e7cb9532e3fa1c662596779",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f360fbd77e7cb9532e3fa1c662596779"
+    },
+    {
+      "hash": "ASBoJRW6AM20DDGAgaIRdWUAx0Pp0apP96ODb5_akEY",
+      "key": "49983edaa6f985aee09741a5fa75e519",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/49983edaa6f985aee09741a5fa75e519"
+    },
+    {
+      "hash": "bszXs6bkESAvcsO3AOYz8VUlzbqdSOveTJT6XjFW-qI",
+      "key": "969eeee7a24238bd13c2e715b91668ef",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/969eeee7a24238bd13c2e715b91668ef"
+    },
+    {
+      "hash": "bUi03H9ZljFmPc8Cm5VnYfavOITDe2RPOTUk_JBb9yU",
+      "key": "4dd323806e322f78c444bf024cfb660b",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4dd323806e322f78c444bf024cfb660b"
+    },
+    {
+      "hash": "dNiIK7dQZdH_dyY69Z240yjrJvkHmwadS6FeeLsjUaU",
+      "key": "b18bdb415b6e2185747e89eea8563333",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/b18bdb415b6e2185747e89eea8563333"
+    },
+    {
+      "hash": "Y4O5swf1ISYokWzodYE0UU69uJGz67zG-cYwFWW1NVM",
+      "key": "d6ccb7811e88b43323da300f553bc34f",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d6ccb7811e88b43323da300f553bc34f"
+    },
+    {
+      "hash": "Ma8WCJVVew_GXK7PkD1DLpbUKAg32zo3Hq9vwRACNZ4",
+      "key": "27081174eac50e5bbc47ea19b5c81872",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/27081174eac50e5bbc47ea19b5c81872"
+    },
+    {
+      "hash": "ozkQhEa8YJLD_yU37Rl9gRMOfDDcsv4Z2O2qtwlwYqY",
+      "key": "fbfbefeeb8fff1afdc0d3f52c8c0fffd",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/fbfbefeeb8fff1afdc0d3f52c8c0fffd"
+    },
+    {
+      "hash": "uAAW2clGVwSsZId6w1OE_frysJMgEp2W7VOhx-IVIKY",
+      "key": "44cffa007b3296155a7d250fa11151bd",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/44cffa007b3296155a7d250fa11151bd"
+    },
+    {
+      "hash": "-8I8nCviZo82Bkt_w2RGA2v0riOMSHvXy9kK6WKSqWs",
+      "key": "0e7c052641eeea8086170d80eb471796",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/0e7c052641eeea8086170d80eb471796"
+    },
+    {
+      "hash": "GqMJUQpupxRig7C9agKR3UW4DKdEnfGl5KjxGgMoNpk",
+      "key": "f24afa1022c80637e3e5e16169c688e0",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/f24afa1022c80637e3e5e16169c688e0"
+    },
+    {
+      "hash": "R2T4BD9-mad6dYKLcGIvNEYIjXbjEMwT7QTaPEHAaMg",
+      "key": "8c0802255a398760075ddd845506f087",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/8c0802255a398760075ddd845506f087"
+    },
+    {
+      "hash": "3fxPtwNL8qGo_wo6FbYlxUp8DyvOJEu_nMjmMsmRJ0U",
+      "key": "4855a96a7ad4328daf1b360f36347155",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4855a96a7ad4328daf1b360f36347155"
+    },
+    {
+      "hash": "5et-TtxxS3OCt-icdltlPmaMSsnCoWtbyw_0GLQZyOs",
+      "key": "ce8cbb97ffac4c9ee1cf6e824874d617",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/ce8cbb97ffac4c9ee1cf6e824874d617"
+    },
+    {
+      "hash": "XgVKhISKGcFiJt98zV70bvb1SI4Jjt5GYpVJR2r-tFA",
+      "key": "92def6db74c3237f2e66104db09549b1",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/92def6db74c3237f2e66104db09549b1"
+    },
+    {
+      "hash": "26WX01raLjdgirHfBniB-SsNAcwNiLTUMVbay-TDwHo",
+      "key": "6c6b16dadda65ecad628fee8f2775086",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/6c6b16dadda65ecad628fee8f2775086"
+    },
+    {
+      "hash": "fhuqgM4RkChCw148nTt3pDcbHkcT9eALLRF0yGo2RcQ",
+      "key": "30ed0aa8ba0ea081c881722acfb1b9d6",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/30ed0aa8ba0ea081c881722acfb1b9d6"
+    },
+    {
+      "hash": "yvUA3ZH_XiyoSkKkz57dB3piAgpwMkPeVpLMW9cIPZY",
+      "key": "101c56f1dfc468e6d0a852a06e21c5f4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/101c56f1dfc468e6d0a852a06e21c5f4"
+    },
+    {
+      "hash": "s6v84AryW4a8hpTDJTUCZO1i55QMVofdF1xCy9lV_f4",
+      "key": "1bb5c8526124b9e957d4a192d7cdfb1e",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/1bb5c8526124b9e957d4a192d7cdfb1e"
+    },
+    {
+      "hash": "mFk1hklaSrWTCVMzpHCeuqBGLDSPKNFQXtVGYzmbR9c",
+      "key": "3647ed135e7711360c6430a18ec8950a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/3647ed135e7711360c6430a18ec8950a"
+    },
+    {
+      "hash": "JDbzH_m1sSYI0xZVp7BiwOdWXoa1w2lcieABiyTmfBU",
+      "key": "41e6f1686cbdb1320121677ed21b52b5",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/41e6f1686cbdb1320121677ed21b52b5"
+    },
+    {
+      "hash": "giNOf1_X6SYgj_FNaz3i3sygPe5z9VtXXw9Bjbvrp38",
+      "key": "6d786069cc2fa603103341b41403da14",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/6d786069cc2fa603103341b41403da14"
+    },
+    {
+      "hash": "FqoFajXqtL15xCr0UUXmxEhGHbpkqbZ6e4zhUir7Vs0",
+      "key": "cce5bd3bce436f011346e89d473002de",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/cce5bd3bce436f011346e89d473002de"
+    },
+    {
+      "hash": "Rjo58RW0gBSXrgyNVXZQW4wXMiJ-adi5TD4smw-2KDk",
+      "key": "02823210b72baf4745f61f828b05f2c6",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/02823210b72baf4745f61f828b05f2c6"
+    },
+    {
+      "hash": "U41k799TuVdUUYD4VIEAr02DPtN5MFvDZPqfbzEDP-E",
+      "key": "9b318258461345fd5acaa435bb131936",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/9b318258461345fd5acaa435bb131936"
+    },
+    {
+      "hash": "LRX2c9EjRb7LBh4_K4h0nGX0-EeIaWsCFjtrn4NUDhQ",
+      "key": "d8e7dac9745894d82933e434e48fc10a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/d8e7dac9745894d82933e434e48fc10a"
+    },
+    {
+      "hash": "3DrRy4LlRMDC37EH3wmt0g7sJSWyhHq3L01l0cePG2g",
+      "key": "3b5eaf5c42bb49e673f8ccc05b1be9e5",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/3b5eaf5c42bb49e673f8ccc05b1be9e5"
+    },
+    {
+      "hash": "84W19hpWH92rw8ld1ZaUWL5bzbkTaRQCTvToE8UzSHM",
+      "key": "5e9fecdaaa5332b0d82a0a4e0c93b4b8",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/5e9fecdaaa5332b0d82a0a4e0c93b4b8"
+    },
+    {
+      "hash": "gOv3lwbo47Iq5uCBIV5VrVU1EBAlyL5EOhwq-_SQLkw",
+      "key": "31de13867ff6da78d910357d156f21b1",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/31de13867ff6da78d910357d156f21b1"
+    },
+    {
+      "hash": "BlILUzVmxtRyt1h49TIudDq_A55VgTKwdJHEhFhihSY",
+      "key": "3462a0b01a713fc2df70c0a1d554da78",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/3462a0b01a713fc2df70c0a1d554da78"
+    },
+    {
+      "hash": "4uu4TjztcwBZ7PztMpd0wLyk3dGUDqHTRlcBw72nOaM",
+      "key": "504b2fc6b375b53bb8bd2e1f775bbaec",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/504b2fc6b375b53bb8bd2e1f775bbaec"
+    },
+    {
+      "hash": "WVNZxyG2gbscKOpjVMMPO3kOfd4fCps5c8wVmcpCYkM",
+      "key": "6c43dc1fd937e3ba1146d1f1953d1c3d",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/6c43dc1fd937e3ba1146d1f1953d1c3d"
+    },
+    {
+      "hash": "cJtv4Lqwz2h8ZH8GnqK0zpYH3ZgQjSKtl17rJpGTils",
+      "key": "93f200f88f68a72a06964261d1827b42",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/93f200f88f68a72a06964261d1827b42"
+    },
+    {
+      "hash": "M63H5cOoi5FcDVXscAypqVEG7pHPAYb7gwWHQPpLfhc",
+      "key": "aa46e5b163ae7ad074f306d4aaee895e",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/aa46e5b163ae7ad074f306d4aaee895e"
+    },
+    {
+      "hash": "62sJH7qXg8SEgJStV4J6hXhwUXVO_1OOs21LITxWSgI",
+      "key": "82f0b5c8b10eebbab20e508fadf73701",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/82f0b5c8b10eebbab20e508fadf73701"
+    },
+    {
+      "hash": "nQ5oJijsfoTZNGJGjdDwboGqyWIluSiRYNh1AwY0o2I",
+      "key": "29c00eab3b6fcacbd6af6cf7038960e9",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/29c00eab3b6fcacbd6af6cf7038960e9"
+    },
+    {
+      "hash": "nXxGAojg9UuaurCnsMnxW4jboRNVxAHfPp3a1-d0kGU",
+      "key": "2e2bc357e69aa6fa8ff064a66b0c57fd",
+      "fileExtension": ".jpg",
+      "contentType": "image/jpeg",
+      "url": "./assets/2e2bc357e69aa6fa8ff064a66b0c57fd"
+    },
+    {
+      "hash": "mFk9eufoslp8-yoGJt8GOWI36mkb3YoZ0DNkfEk8thQ",
+      "key": "864f903334bdfc6e4105df76ac432598",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/864f903334bdfc6e4105df76ac432598"
+    },
+    {
+      "hash": "qMVsNmlr3_1C0t89tstBYg_hgL4LdpzoL0mXhflg1ME",
+      "key": "4caaa4a81a8d96a9ff177ff12c3c3709",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4caaa4a81a8d96a9ff177ff12c3c3709"
+    },
+    {
+      "hash": "KVOtbQm6oq3YEVHnoL5iRQrvxU_q4fW31OgybZjNtfA",
+      "key": "bdc27a161a329c4b756a2f53b4fdd7ed",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/bdc27a161a329c4b756a2f53b4fdd7ed"
+    },
+    {
+      "hash": "qlvQ-akWqdtshnUJ5sgxoRVZyR3kwGcPIjV7Hnt3Ulc",
+      "key": "08318dc32b4807eb996736f94ce06fa4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/08318dc32b4807eb996736f94ce06fa4"
+    },
+    {
+      "hash": "duKfY6XDgdjkZkZsubx9KyD7AsLKc9RwNXj0qWwd8JE",
+      "key": "61c2ce53259d54d3bbd0df6c244203d6",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/61c2ce53259d54d3bbd0df6c244203d6"
+    },
+    {
+      "hash": "mLTKcS9kAhgC8hDxN9pvgpO8SnHx4tW2Ps_c7kedq2s",
+      "key": "4b3f65fca185b4e2b5b4506209eaed63",
+      "fileExtension": ".jpg",
+      "contentType": "image/jpeg",
+      "url": "./assets/4b3f65fca185b4e2b5b4506209eaed63"
+    },
+    {
+      "hash": "rGI6_sur_ijHqe4AdeAG7c4WQV-cLReE6j8wpY6F9sc",
+      "key": "dbfa631e4c627b05b52fea081d83c8d7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/dbfa631e4c627b05b52fea081d83c8d7"
+    },
+    {
+      "hash": "ndT0uM5iy8U7RUOYj-7jGeu3CbUl8q4XCzMzHLMim64",
+      "key": "36377c627ee1f3996fb1a42d3bff7960",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/36377c627ee1f3996fb1a42d3bff7960"
+    },
+    {
+      "hash": "26aKocvGx4zNyrTXH8-NlAf_hP2afsgeDnMPdDGsIvg",
+      "key": "864a2a3987799f0496578fff7eb5985b",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/864a2a3987799f0496578fff7eb5985b"
+    },
+    {
+      "hash": "ohrCFBSlCMGtl09cMlLBytidiKsX1GdAbY9kOcyBvrA",
+      "key": "8a13174fb7afacacb3a3ddb4950bfc53",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/8a13174fb7afacacb3a3ddb4950bfc53"
+    },
+    {
+      "hash": "ADdoh0Mmrj38v-s7q83OtAjESLGExsB473DHuaBEt7Q",
+      "key": "4363765edf2466922eddfd3278e158e7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "./assets/4363765edf2466922eddfd3278e158e7"
+    }
+  ],
+  "metadata": {},
+  "extra": {
+    "expoClient": {
+      "name": "MyCode",
+      "slug": "t3-code",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "scheme": "t3code",
+      "version": "2.6.3",
+      "runtimeVersion": {
+        "policy": "appVersion"
+      },
+      "orientation": "portrait",
+      "icon": "../../assets/prod/black-ios-1024.png",
+      "userInterfaceStyle": "automatic",
+      "updates": {
+        "enabled": true,
+        "url": "https://raw.githubusercontent.com/lwllvyb/mycode-release/main/ota/ios/2.6.3/manifest.json",
+        "checkAutomatically": "ON_LOAD",
+        "fallbackToCacheTimeout": 0
+      },
+      "ios": {
+        "icon": "../../assets/prod/app-icon.icon",
+        "supportsTablet": true,
+        "requireFullScreen": false,
+        "bundleIdentifier": "com.leewish.mycode",
+        "entitlements": {
+          "keychain-access-groups": [
+            "$(AppIdentifierPrefix)com.leewish.mycode"
+          ]
+        },
+        "infoPlist": {
+          "CFBundleDisplayName": "MyCode",
+          "UISupportedInterfaceOrientations": [
+            "UIInterfaceOrientationPortrait",
+            "UIInterfaceOrientationLandscapeLeft",
+            "UIInterfaceOrientationLandscapeRight"
+          ],
+          "NSAppTransportSecurity": {
+            "NSAllowsArbitraryLoads": true
+          },
+          "NSLocalNetworkUsageDescription": "Allow MyCode to connect to MyCode servers on your local network or tailnet.",
+          "UIViewControllerBasedStatusBarAppearance": true,
+          "NSPhotoLibraryAddUsageDescription": "Allow MyCode to save images and videos to your photo library.",
+          "UIBackgroundModes": [
+            "audio"
+          ],
+          "ITSAppUsesNonExemptEncryption": false
+        }
+      },
+      "android": {
+        "icon": "../../assets/prod/black-ios-1024.png",
+        "package": "com.t3tools.t3code",
+        "adaptiveIcon": {
+          "backgroundColor": "#000000",
+          "foregroundImage": "./assets/android-icon-foreground.png",
+          "monochromeImage": "./assets/android-icon-mark.png"
+        },
+        "predictiveBackGestureEnabled": true,
+        "blockedPermissions": [
+          "android.permission.ACTIVITY_RECOGNITION"
+        ],
+        "intentFilters": [
+          {
+            "action": "VIEW",
+            "autoVerify": true,
+            "data": [
+              {
+                "scheme": "https",
+                "host": "app.t3.codes",
+                "pathPrefix": "/threads/"
+              }
+            ],
+            "category": [
+              "BROWSABLE",
+              "DEFAULT"
+            ]
+          }
+        ],
+        "permissions": [
+          "android.permission.RECORD_AUDIO",
+          "android.permission.MODIFY_AUDIO_SETTINGS",
+          "android.permission.FOREGROUND_SERVICE",
+          "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "android.permission.CAMERA"
+        ]
+      },
+      "web": {
+        "favicon": "../../assets/prod/black-ios-1024.png"
+      },
+      "plugins": [
+        "./plugins/withoutIosPersonalTeamCapabilities.cjs",
+        "../../mycode/mobile/withStaticOtaUpdates.cjs",
+        "expo-asset",
+        [
+          "expo-font",
+          {
+            "ios": {
+              "fonts": [
+                "@expo-google-fonts/dm-sans/400Regular/DMSans_400Regular.ttf",
+                "@expo-google-fonts/dm-sans/500Medium/DMSans_500Medium.ttf",
+                "@expo-google-fonts/dm-sans/700Bold/DMSans_700Bold.ttf",
+                "./assets/fonts/MesloLGS-NF-Regular.ttf",
+                "./assets/fonts/MesloLGS-NF-Bold.ttf"
+              ]
+            },
+            "android": {
+              "fonts": [
+                {
+                  "fontFamily": "DMSans-Regular",
+                  "fontDefinitions": [
+                    {
+                      "path": "@expo-google-fonts/dm-sans/400Regular/DMSans_400Regular.ttf",
+                      "weight": 400
+                    }
+                  ]
+                },
+                {
+                  "fontFamily": "DMSans-Medium",
+                  "fontDefinitions": [
+                    {
+                      "path": "@expo-google-fonts/dm-sans/500Medium/DMSans_500Medium.ttf",
+                      "weight": 500
+                    }
+                  ]
+                },
+                {
+                  "fontFamily": "DMSans-Bold",
+                  "fontDefinitions": [
+                    {
+                      "path": "@expo-google-fonts/dm-sans/700Bold/DMSans_700Bold.ttf",
+                      "weight": 400
+                    },
+                    {
+                      "path": "@expo-google-fonts/dm-sans/700Bold/DMSans_700Bold.ttf",
+                      "weight": 700
+                    }
+                  ]
+                },
+                {
+                  "fontFamily": "MesloLGS-NF-Regular",
+                  "fontDefinitions": [
+                    {
+                      "path": "./assets/fonts/MesloLGS-NF-Regular.ttf",
+                      "weight": 400
+                    },
+                    {
+                      "path": "./assets/fonts/MesloLGS-NF-Bold.ttf",
+                      "weight": 700
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "expo-secure-store",
+        "expo-sqlite",
+        [
+          "expo-sharing",
+          {
+            "ios": {
+              "enabled": false,
+              "extensionBundleIdentifier": "com.leewish.mycode.sharing",
+              "appGroupId": "group.com.leewish.mycode",
+              "activationRule": {
+                "supportsText": true,
+                "supportsWebUrlWithMaxCount": 1,
+                "supportsImageWithMaxCount": 8,
+                "supportsMovieWithMaxCount": 8,
+                "supportsFileWithMaxCount": 8
+              }
+            },
+            "android": {
+              "enabled": true,
+              "singleShareMimeTypes": [
+                "*/*"
+              ],
+              "multipleShareMimeTypes": [
+                "*/*"
+              ]
+            }
+          }
+        ],
+        [
+          "expo-notifications",
+          {
+            "icon": "./assets/android-notification-icon.png",
+            "color": "#FFFFFF",
+            "mode": "production"
+          }
+        ],
+        [
+          "@clerk/expo",
+          {
+            "theme": "./clerk-theme.json",
+            "appleSignIn": false
+          }
+        ],
+        "expo-web-browser",
+        [
+          "expo-quick-actions",
+          {
+            "androidIcons": {
+              "shortcut_icon": {
+                "foregroundImage": "./assets/android-icon-foreground.png",
+                "backgroundColor": "#000000"
+              }
+            }
+          }
+        ],
+        [
+          "expo-audio",
+          {
+            "microphonePermission": "Allow MyCode to use your microphone for voice input and video recording.",
+            "recordAudioAndroid": true,
+            "enableBackgroundPlayback": true,
+            "enableBackgroundRecording": false
+          }
+        ],
+        [
+          "expo-camera",
+          {
+            "cameraPermission": "Allow MyCode to use your camera to scan pairing QR codes and capture photos and videos to attach.",
+            "microphonePermission": "Allow MyCode to use your microphone for voice input and video recording.",
+            "barcodeScannerEnabled": true,
+            "recordAudioAndroid": true
+          }
+        ],
+        [
+          "expo-image-picker",
+          {
+            "photosPermission": false,
+            "microphonePermission": "Allow MyCode to use your microphone for voice input and video recording."
+          }
+        ],
+        [
+          "expo-splash-screen",
+          {
+            "backgroundColor": "#ffffff",
+            "dark": {
+              "backgroundColor": "#0a0a0a"
+            },
+            "ios": {
+              "image": "./assets/splash/welcome-light.png",
+              "resizeMode": "contain",
+              "enableFullScreenImage_legacy": true,
+              "dark": {
+                "image": "./assets/splash/welcome-dark.png",
+                "backgroundColor": "#000000"
+              }
+            }
+          }
+        ],
+        [
+          "expo-build-properties",
+          {
+            "android": {
+              "minSdkVersion": 24,
+              "extraProguardRules": "-dontwarn kotlin.MustUseReturnValues\n-keep class * extends androidx.work.InputMerger { <init>(); }"
+            },
+            "ios": {
+              "deploymentTarget": "18.0",
+              "extraPods": [
+                {
+                  "name": "GoogleUtilities",
+                  "modular_headers": true
+                },
+                {
+                  "name": "RecaptchaInterop",
+                  "modular_headers": true
+                }
+              ]
+            }
+          }
+        ],
+        "./plugins/withIosCocoaPodsUuidCache.cjs",
+        [
+          "expo-sensors",
+          {
+            "motionPermission": false
+          }
+        ],
+        "./plugins/withAndroidNetworkSecurityConfig.cjs",
+        "./plugins/withAndroidOptionalHardwareFeatures.cjs",
+        "./plugins/withAndroidGradleHeap.cjs",
+        "./plugins/withAndroidInputBackground.cjs",
+        "./plugins/withAndroidModernPopupMenu.cjs",
+        "./plugins/withAndroidModernAlertDialog.cjs",
+        "./plugins/withAndroidPredictiveBackCompat.cjs",
+        "./plugins/withAndroidWindowDisplayMetrics.cjs",
+        "./plugins/withAndroidTabletOrientation.cjs",
+        "./plugins/withAndroidFreshLaunchIntent.cjs"
+      ],
+      "extra": {
+        "appVariant": "production",
+        "iosPersonalTeamBuild": true,
+        "relay": {
+          "url": {}
+        },
+        "clerk": {
+          "publishableKey": {},
+          "jwtTemplate": {}
+        },
+        "observability": {
+          "tracesUrl": {},
+          "tracesDataset": {},
+          "tracesToken": {}
+        },
+        "eas": {
+          "projectId": "d763fcb8-d37c-41ea-a773-b54a0ab4a454",
+          "observe": {
+            "endpointUrl": "https://observe.invalid"
+          }
+        }
+      },
+      "owner": "pingdotgg",
+      "experiments": {
+        "reactCompiler": true
+      },
+      "sdkVersion": "58.0.0"
+    }
+  }
+}
